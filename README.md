@@ -33,15 +33,10 @@ Only blocks with city sensors have it. It checks every two minutes while a plan 
 
 ## Games and shows
 
-`.github/workflows/events.yml` refreshes `data/events.json` every morning.
-
-- **Games** need no setup. To check it now: **Actions > Refresh games and shows > Run workflow**.
-- **Concerts and theater** need a free Ticketmaster key:
-  1. Sign up at developer.ticketmaster.com and copy your app's **Consumer Key**.
-  2. In this repository: **Settings > Secrets and variables > Actions > New repository secret**.
-  3. Name it `TICKETMASTER_KEY`, paste the key, save, then run the workflow once.
-
-Never put the key in a file here, because the repository is public. Venues are in `data/venues.json`.
+- **Games** need no setup or key. `.github/workflows/events.yml` refreshes `data/events.json` every morning.
+  To check it now: **Actions > Refresh games > Run workflow**.
+- **Concerts and theater** aren't tracked automatically. When you plan near a venue, the app links to its calendar.
+  Venues and links are in `data/venues.json`. Edit a `url` there if a link stops working.
 
 ## Garages
 
