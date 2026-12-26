@@ -1,4 +1,4 @@
-# Park LA
+# Good Spot
 
 Find street parking in Los Angeles with fewer reported car break-ins.
 

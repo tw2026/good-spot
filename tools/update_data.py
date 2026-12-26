@@ -17,7 +17,7 @@ def when(t):
 
 def main():
     src = open(sys.argv[1], encoding="utf-8-sig", newline="") if len(sys.argv) > 1 else io.TextIOWrapper(
-        urllib.request.urlopen(urllib.request.Request(URL, headers={"User-Agent": "park-la"}), timeout=600), encoding="utf-8-sig", newline="")
+        urllib.request.urlopen(urllib.request.Request(URL, headers={"User-Agent": "good-spot"}), timeout=600), encoding="utf-8-sig", newline="")
     rows = csv.DictReader(src)
     missing = [c for c in NEED if c not in (rows.fieldnames or [])]
     if missing: sys.exit(f"LAPD changed the file. Missing columns: {missing}")
