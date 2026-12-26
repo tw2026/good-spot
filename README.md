@@ -31,6 +31,14 @@ GitHub pauses scheduled runs after about 60 days without activity in the reposit
 The app asks LA's open data (`data.lacity.org`, dataset `e7h6-4a3e`) which metered spaces are vacant, straight from the phone.
 Only blocks with city sensors have it. It checks every two minutes while a plan for the current hour is on screen.
 
+## Your own web address (optional)
+
+1. Buy a domain from any registrar.
+2. In **Settings > Pages > Custom domain**, enter it and save.
+3. At the registrar, follow GitHub's DNS steps for a custom domain, then turn on **Enforce HTTPS**. Location only works over HTTPS.
+
+Uploading a new version? Don't delete the `CNAME` file GitHub adds.
+
 ## What to know
 
 - Counts are reports, not odds. Never promise that a spot is safe.
@@ -42,4 +50,4 @@ Only blocks with city sensors have it. It checks every two minutes while a plan 
 
 LAPD NIBRS Offenses Dataset and LADOT Metered Parking Inventory (City of Los Angeles). Streets (c) OpenStreetMap
 contributors, ODbL, via github.com/jordanhilado/floodfill. Neighborhoods: Los Angeles Times Mapping L.A.
-Map drawing: deck.gl (MIT). Font: Manrope (OFL).
+Map drawing: MapLibre GL JS (BSD). Map tiles: OpenFreeMap, (c) OpenMapTiles, OpenStreetMap data. Font: Manrope (OFL).
