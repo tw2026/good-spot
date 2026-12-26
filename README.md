@@ -31,6 +31,18 @@ GitHub pauses scheduled runs after about 60 days without activity in the reposit
 The app asks LA's open data (`data.lacity.org`, dataset `e7h6-4a3e`) which metered spaces are vacant, straight from the phone.
 Only blocks with city sensors have it. It checks every two minutes while a plan for the current hour is on screen.
 
+## Games and shows
+
+`.github/workflows/events.yml` refreshes `data/events.json` every morning.
+
+- **Games** need no setup. To check it now: **Actions > Refresh games and shows > Run workflow**.
+- **Concerts and theater** need a free Ticketmaster key:
+  1. Sign up at developer.ticketmaster.com and copy your app's **Consumer Key**.
+  2. In this repository: **Settings > Secrets and variables > Actions > New repository secret**.
+  3. Name it `TICKETMASTER_KEY`, paste the key, save, then run the workflow once.
+
+Never put the key in a file here, because the repository is public. Venues are in `data/venues.json`.
+
 ## Garages
 
 `data/garages.json` is a hand-picked list of larger public garages and lots. Each line is one place.

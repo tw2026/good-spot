@@ -1,0 +1,109 @@
+{
+"sources": {
+"game": "2026-12-26T16:00Z"
+},
+"events": [
+{
+"n": "Kings vs Mammoth",
+"v": "Crypto.com Arena",
+"t": "2026-12-27T03:00Z",
+"k": "game"
+},
+{
+"n": "Lakers vs Grizzlies",
+"v": "Crypto.com Arena",
+"t": "2026-12-28T02:00Z",
+"k": "game"
+},
+{
+"n": "Lakers vs Rockets",
+"v": "Crypto.com Arena",
+"t": "2026-12-30T03:30Z",
+"k": "game"
+},
+{
+"n": "Kings vs Maple Leafs",
+"v": "Crypto.com Arena",
+"t": "2026-12-31T03:00Z",
+"k": "game"
+},
+{
+"n": "Kings vs Devils",
+"v": "Crypto.com Arena",
+"t": "2027-01-03T02:00Z",
+"k": "game"
+},
+{
+"n": "Kings vs Flyers",
+"v": "Crypto.com Arena",
+"t": "2027-01-05T03:00Z",
+"k": "game"
+},
+{
+"n": "Kings vs Capitals",
+"v": "Crypto.com Arena",
+"t": "2027-01-07T03:00Z",
+"k": "game"
+},
+{
+"n": "Lakers vs Celtics",
+"v": "Crypto.com Arena",
+"t": "2027-01-08T03:00Z",
+"k": "game"
+},
+{
+"n": "Lakers vs Pistons",
+"v": "Crypto.com Arena",
+"t": "2027-01-09T03:00Z",
+"k": "game"
+},
+{
+"n": "Kings vs Stars",
+"v": "Crypto.com Arena",
+"t": "2027-01-10T02:00Z",
+"k": "game"
+},
+{
+"n": "Kings vs Rangers",
+"v": "Crypto.com Arena",
+"t": "2027-01-12T03:00Z",
+"k": "game"
+},
+{
+"n": "Kings vs Blues",
+"v": "Crypto.com Arena",
+"t": "2027-01-14T03:00Z",
+"k": "game"
+},
+{
+"n": "Lakers vs Magic",
+"v": "Crypto.com Arena",
+"t": "2027-01-15T03:00Z",
+"k": "game"
+},
+{
+"n": "Lakers vs Bucks",
+"v": "Crypto.com Arena",
+"t": "2027-01-18T02:00Z",
+"k": "game"
+},
+{
+"n": "Kings vs Kraken",
+"v": "Crypto.com Arena",
+"t": "2027-01-20T03:00Z",
+"k": "game"
+},
+{
+"n": "Kings vs Oilers",
+"v": "Crypto.com Arena",
+"t": "2027-01-22T03:00Z",
+"k": "game"
+},
+{
+"n": "Lakers vs Kings",
+"v": "Crypto.com Arena",
+"t": "2027-01-23T03:00Z",
+"k": "game"
+}
+]
+}

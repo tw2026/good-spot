@@ -1,0 +1,17 @@
+[
+{"name":"Crypto.com Arena","lat":34.0430,"lon":-118.2673,"size":3,"match":"crypto\\.?com arena"},
+{"name":"Dodger Stadium","lat":34.0739,"lon":-118.2400,"size":3,"match":"dodger stadium"},
+{"name":"BMO Stadium","lat":34.0128,"lon":-118.2841,"size":3,"match":"bmo stadium"},
+{"name":"LA Memorial Coliseum","lat":34.0141,"lon":-118.2879,"size":3,"match":"memorial coliseum"},
+{"name":"Hollywood Bowl","lat":34.1122,"lon":-118.3391,"size":3,"match":"hollywood bowl"},
+{"name":"Pauley Pavilion","lat":34.0703,"lon":-118.4469,"size":2,"match":"pauley pavilion"},
+{"name":"Galen Center","lat":34.0211,"lon":-118.2797,"size":2,"match":"galen center"},
+{"name":"Peacock Theater","lat":34.0445,"lon":-118.2670,"size":2,"match":"peacock theater"},
+{"name":"Greek Theatre","lat":34.1195,"lon":-118.2963,"size":2,"match":"greek theatre"},
+{"name":"Shrine Auditorium","lat":34.0232,"lon":-118.2816,"size":2,"match":"shrine (auditorium|expo)"},
+{"name":"Hollywood Palladium","lat":34.0983,"lon":-118.3244,"size":1,"match":"hollywood palladium"},
+{"name":"Pantages Theatre","lat":34.1019,"lon":-118.3258,"size":1,"match":"pantages"},
+{"name":"Dolby Theatre","lat":34.1027,"lon":-118.3402,"size":1,"match":"dolby theatre"},
+{"name":"The Wiltern","lat":34.0614,"lon":-118.3087,"size":1,"match":"wiltern"},
+{"name":"The Novo","lat":34.0452,"lon":-118.2660,"size":1,"match":"the novo"}
+]
