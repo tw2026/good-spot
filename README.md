@@ -46,9 +46,12 @@ Sources: City of LA parking lot report (Dec 2023), LADOT rates adopted June 2025
 
 ## Your own web address (optional)
 
-1. Buy a domain from any registrar.
-2. In **Settings > Pages > Custom domain**, enter it and save.
-3. At the registrar, follow GitHub's DNS steps for a custom domain, then turn on **Enforce HTTPS**. Location only works over HTTPS.
+1. Buy a domain.
+2. **First, on GitHub:** Settings > Pages > Custom domain. Enter it and save.
+3. **Then, at the registrar's DNS page,** remove any parking records and add:
+   - four `A` records for `@`: 185.199.108.153, 185.199.109.153, 185.199.110.153, 185.199.111.153
+   - one `CNAME` record for `www` pointing to `YOURNAME.github.io`
+4. When GitHub's DNS check passes, turn on **Enforce HTTPS** (up to 24 hours). Location only works over HTTPS.
 
 Uploading a new version? Don't delete the `CNAME` file GitHub adds.
 
@@ -60,6 +63,8 @@ Uploading a new version? Don't delete the `CNAME` file GitHub adds.
 - "Ask" only works in the Claude version. On your own site it would need a server and an API key.
 
 ## Credits
+
+Made by Thierry Wijaya (thierryw@uci.edu, linkedin.com/in/thierry-wijaya).
 
 LAPD NIBRS Offenses Dataset and LADOT Metered Parking Inventory (City of Los Angeles). Streets (c) OpenStreetMap
 contributors, ODbL, via github.com/jordanhilado/floodfill. Neighborhoods: Los Angeles Times Mapping L.A.
