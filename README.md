@@ -31,6 +31,12 @@ GitHub pauses scheduled runs after about 60 days without activity in the reposit
 The app asks LA's open data (`data.lacity.org`, dataset `e7h6-4a3e`) which metered spaces are vacant, straight from the phone.
 Only blocks with city sensors have it. It checks every two minutes while a plan for the current hour is on screen.
 
+## Garages
+
+`data/garages.json` is a hand-picked list of larger public garages and lots. Each line is one place.
+Edit a line to fix a price, delete it to remove a place, or copy one to add another, then commit.
+Sources: City of LA parking lot report (Dec 2023), LADOT rates adopted June 2025, and venue parking pages.
+
 ## Your own web address (optional)
 
 1. Buy a domain from any registrar.
